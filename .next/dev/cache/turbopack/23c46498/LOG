@@ -1074,3 +1074,15 @@ FAM | META SEQ | SST SEQ         | RANGE
   0 | 00001067 | 00001066 SST    |                        [=======================================================================]     | 3aefa6fd5cf2deb4-f42f94001fcb5351 (0 MiB, fresh)
   2 | 00001068 | 00001065 SST    |                         O                                                                            | 3ffdfb3b7d50fcf1-3ffdfb3b7d50fcf1 (0 MiB, fresh)
   1 | 00001069 | 00001064 SST    |                         O                                                                            | 3ffdfb3b7d50fcf1-3ffdfb3b7d50fcf1 (0 MiB, fresh)
+Time 2026-03-15T10:13:51.1357024Z
+Commit 00001075 4 keys in 18ms 708µs 400ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00001073 | 00001072 SST    |                        [=======================================================================]     | 3aefa6fd5cf2deb4-f42f94001fcb5351 (0 MiB, fresh)
+  1 | 00001074 | 00001070 SST    |                         O                                                                            | 3ffdfb3b7d50fcf1-3ffdfb3b7d50fcf1 (0 MiB, fresh)
+  2 | 00001075 | 00001071 SST    |                         O                                                                            | 3ffdfb3b7d50fcf1-3ffdfb3b7d50fcf1 (0 MiB, fresh)
+Time 2026-03-15T10:16:27.0754906Z
+Commit 00001081 4 keys in 9ms 384µs 200ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00001079 | 00001078 SST    |                        [=======================================================================]     | 3aefa6fd5cf2deb4-f42f94001fcb5351 (0 MiB, fresh)
+  2 | 00001080 | 00001077 SST    |                         O                                                                            | 3ffdfb3b7d50fcf1-3ffdfb3b7d50fcf1 (0 MiB, fresh)
+  1 | 00001081 | 00001076 SST    |                         O                                                                            | 3ffdfb3b7d50fcf1-3ffdfb3b7d50fcf1 (0 MiB, fresh)
