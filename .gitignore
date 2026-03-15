@@ -14,7 +14,9 @@ build/
 
 # env files
 .env*.local
+.env
 
 # prisma
 /prisma/dev.db
 /prisma/dev.db-journal
+

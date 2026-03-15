@@ -55,23 +55,44 @@ var __TURBOPACK__imported__module__$5b$externals$5d2f40$prisma$2f$client__$5b$ex
 ;
 ;
 const prisma = new __TURBOPACK__imported__module__$5b$externals$5d2f40$prisma$2f$client__$5b$external$5d$__$2840$prisma$2f$client$2c$__cjs$2c$__$5b$project$5d2f$node_modules$2f40$prisma$2f$client$29$__["PrismaClient"]();
-async function GET() {
-    const seats = await prisma.seat.findMany();
+async function GET(req) {
+    const { searchParams } = new URL(req.url);
+    const shopId = searchParams.get('shopId');
+    if (!shopId) return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
+        error: "Shop ID required"
+    }, {
+        status: 400
+    });
+    const seats = await prisma.seat.findMany({
+        where: {
+            shopId: shopId
+        }
+    });
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json(seats);
 }
 async function POST(req) {
     try {
-        const { seats } = await req.json();
-        // 全削除してから、現在の画面の状態を全登録する（トランザクション）
+        const { shopId, seats } = await req.json();
+        if (!shopId) return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
+            error: "Shop ID required"
+        }, {
+            status: 400
+        });
+        // トランザクション：現在の店舗の席を一度消して、新しい配置で作り直す
         await prisma.$transaction([
-            prisma.seat.deleteMany({}),
+            prisma.seat.deleteMany({
+                where: {
+                    shopId: shopId
+                }
+            }),
             prisma.seat.createMany({
                 data: seats.map((s)=>({
-                        code: s.code || "無名",
+                        shopId: shopId,
+                        code: s.code || "席",
                         x: Math.round(s.x),
                         y: Math.round(s.y),
-                        type: s.type,
-                        status: s.status || 'AVAILABLE'
+                        type: s.type || "TABLE",
+                        status: s.status || "AVAILABLE"
                     }))
             })
         ]);
@@ -79,9 +100,9 @@ async function POST(req) {
             success: true
         });
     } catch (error) {
-        console.error(error);
+        console.error("座席保存エラー:", error);
         return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
-            error: '保存失敗'
+            error: "保存失敗"
         }, {
             status: 500
         });

@@ -57,11 +57,21 @@ var __TURBOPACK__imported__module__$5b$externals$5d2f40$prisma$2f$client__$5b$ex
 ;
 ;
 const prisma = new __TURBOPACK__imported__module__$5b$externals$5d2f40$prisma$2f$client__$5b$external$5d$__$2840$prisma$2f$client$2c$__cjs$2c$__$5b$project$5d2f$node_modules$2f40$prisma$2f$client$29$__["PrismaClient"]();
-async function GET() {
+async function GET(req) {
     try {
+        const { searchParams } = new URL(req.url);
+        const shopId = searchParams.get('shopId');
+        if (!shopId) {
+            return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
+                error: "shopIdが必要です"
+            }, {
+                status: 400
+            });
+        }
         const waiting = await prisma.waiting.findMany({
             where: {
-                status: 'WAITING'
+                shopId: shopId,
+                status: 'WAITING' // 案内済みの人は除外して取得
             },
             orderBy: {
                 createdAt: 'asc'
@@ -78,18 +88,55 @@ async function GET() {
 }
 async function POST(req) {
     try {
-        const { name, prefType, partySize } = await req.json();
-        const newEntry = await prisma.waiting.create({
-            data: {
-                name: name,
-                prefType: prefType,
-                partySize: Number(partySize),
+        const body = await req.json();
+        const { shopId, name, prefType, partySize } = body;
+        // 本日の整理券番号を生成
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
+        const count = await prisma.waiting.count({
+            where: {
+                shopId,
+                createdAt: {
+                    gte: today
+                }
+            }
+        });
+        const ticketNumber = count + 1;
+        // 待ちが0の場合の即案内判定
+        const waitingCount = await prisma.waiting.count({
+            where: {
+                shopId,
                 status: 'WAITING'
             }
         });
-        return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json(newEntry);
+        let finalStatus = 'WAITING';
+        if (waitingCount === 0) {
+            const availableSeats = await prisma.seat.findMany({
+                where: {
+                    shopId,
+                    status: 'AVAILABLE'
+                }
+            });
+            // 簡易判定: 空席があれば即案内(COMPLETED)
+            if (availableSeats.length > 0) {
+                if (prefType === 'ANY' || availableSeats.some((s)=>s.type === prefType)) {
+                    finalStatus = 'COMPLETED';
+                }
+            }
+        }
+        const entry = await prisma.waiting.create({
+            data: {
+                shopId,
+                name,
+                prefType,
+                partySize: Number(partySize),
+                number: ticketNumber,
+                status: finalStatus
+            }
+        });
+        return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json(entry);
     } catch (e) {
-        console.error("DB保存エラー:", e);
+        console.error("受付POSTエラー:", e);
         return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
             error: "登録失敗"
         }, {
@@ -99,19 +146,29 @@ async function POST(req) {
 }
 async function PATCH(req) {
     try {
-        const { id } = await req.json();
-        await prisma.waiting.update({
+        const { id, status } = await req.json();
+        if (!id || !status) {
+            return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
+                error: "idとstatusが必要です"
+            }, {
+                status: 400
+            });
+        }
+        // ここで DB の status を 'COMPLETED' や 'CANCELLED' に書き換える
+        const updated = await prisma.waiting.update({
             where: {
                 id: id
             },
             data: {
-                status: 'COMPLETED'
+                status: status
             }
         });
         return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
-            success: true
+            success: true,
+            updated
         });
     } catch (e) {
+        console.error("ステータス更新エラー:", e);
         return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
             error: "更新失敗"
         }, {
