@@ -10,11 +10,9 @@
   },
   "dependencies": {
     "@prisma/client": "latest",
-    "@tailwindcss/postcss": "^4.0.0",
-    "autoprefixer": "^10.4.0",
+    "@tailwindcss/postcss": "^4.2.1",
     "lucide-react": "latest",
     "next": "latest",
-    "postcss": "^8.4.0",
     "react": "latest",
     "react-dom": "latest"
   },
@@ -22,10 +20,10 @@
     "@types/node": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",
-    "autoprefixer": "latest",
-    "postcss": "latest",
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
     "prisma": "^6.4.1",
-    "tailwindcss": "^4.0.0",
+    "tailwindcss": "^4.2.1",
     "typescript": "latest"
   }
 }

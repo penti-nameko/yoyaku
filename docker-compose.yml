@@ -19,8 +19,12 @@ services:
     environment:
       # ここを確実に db に固定
       - DATABASE_URL=postgresql://postgres:root@db:5432/yoyaku_db?schema=public
+      - NODE_ENV=production
+      - NODE_OPTIONS=--dns-result-order=ipv4first
+      - NEXT_PUBLIC_CSP_OVERRIDE="script-src 'self' 'unsafe-eval' 'unsafe-inline'; object-src 'none';"
     depends_on:
       - db
+    command: npm run start
 
 volumes:
   postgres_data:

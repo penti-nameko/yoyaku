@@ -1,6 +1,6 @@
 datasource db {
   provider = "postgresql"
-  url      = "postgresql://postgres:root@db:5432/yoyaku_db"
+  url      = env("DATABASE_URL") // 必ず env() を使う
 }
 
 generator client {
@@ -19,7 +19,7 @@ model Shop {
 
 model Seat {
   id      String @id @default(cuid())
-  code    String @unique // ここに @unique を追加
+  code    String // ここに @unique を追加
   x       Int
   y       Int
   type    String

@@ -1,41 +1,25 @@
-# --- Build Stage ---
-# ここで「builder」という名前を定義しています
-FROM node:20-alpine AS builder
+FROM node:20-alpine
 WORKDIR /app
 
+# 環境変数
+ENV NODE_ENV production
+ENV NEXT_TELEMETRY_DISABLED 1
 
-# ファイルのコピー
+# 依存関係をインストール
 COPY package*.json ./
-COPY prisma ./prisma/
 
-# 依存関係のインストール
-RUN rm -f .env .env.local
+# ここを修正：強制的に autoprefixer 等をインストール
 RUN npm install
+RUN npm install autoprefixer @tailwindcss/postcss tailwindcss
+
+# 全ファイルをコピー
 COPY . .
 
-# Prisma生成とビルド
+# ビルド
 RUN npx prisma generate
 RUN npm run build
 
-# --- Production Stage ---
-FROM node:20-alpine AS runner
-WORKDIR /app
-
-ENV NODE_ENV production
-ENV NEXT_TELEMETRY_DISABLED=1
-
-# 必要なファイルだけをコピー
-# 前のステージ (builder) からコピーすることを明示
-COPY --from=builder /app/next.config.js ./
-COPY --from=builder /app/package.json ./
-COPY --from=builder /app/node_modules ./node_modules
-COPY --from=builder /app/.next ./.next
-COPY --from=builder /app/prisma ./prisma
-
-# 空のpublicフォルダを作成
-RUN mkdir -p public
-
 EXPOSE 3000
 
-# 起動コマンド
+# 起動
 CMD ["sh", "-c", "npx prisma db push && npm start"]
