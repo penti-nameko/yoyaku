@@ -1,0 +1,5 @@
+[
+  { "code": "A-1", "x": 50, "y": 60, "type": "window" },
+  { "code": "A-2", "x": 100, "y": 60, "type": "any" },
+  { "code": "E-1", "x": 300, "y": 60, "type": "aisle" }
+]

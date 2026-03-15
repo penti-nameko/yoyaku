@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/monet/Desktop/yoyaku/src/app/layout.tsx"],"sourcesContent":["import './globals.css';\r\n\r\nexport default function RootLayout({ children }: { children: React.ReactNode }) {\r\n  return (\r\n    <html lang=\"ja\">\r\n      <head>\r\n        {/* 強制的にTailwindを読み込むCDN */}\r\n        <script src=\"https://cdn.tailwindcss.com\"></script>\r\n      </head>\r\n      <body className=\"bg-[#fdfcfb] text-[#3d3935] antialiased\">\r\n        {children}\r\n      </body>\r\n    </html>\r\n  );\r\n}"],"names":[],"mappings":";;;;;;;AAEe,SAAS,WAAW,EAAE,QAAQ,EAAiC;IAC5E,qBACE,8OAAC;QAAK,MAAK;;0BACT,8OAAC;0BAEC,cAAA,8OAAC;oBAAO,KAAI;;;;;;;;;;;0BAEd,8OAAC;gBAAK,WAAU;0BACb;;;;;;;;;;;;AAIT"}},
+    {"offset": {"line": 47, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/monet/Desktop/yoyaku/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,4HACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}

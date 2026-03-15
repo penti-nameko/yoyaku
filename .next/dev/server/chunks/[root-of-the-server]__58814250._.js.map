@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 39, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/monet/Desktop/yoyaku/src/app/api/waiting/route.ts"],"sourcesContent":["const handleRegister = async () => {\r\n  if (!customerName) return alert(\"お名前を入力してください\");\r\n  \r\n  const res = await fetch('/api/waiting', {\r\n    method: 'POST',\r\n    headers: { 'Content-Type': 'application/json' },\r\n    body: JSON.stringify({ name: customerName, prefType }),\r\n  });\r\n\r\n  if (res.ok) {\r\n    alert(`${customerName}様、受付完了しました！`);\r\n    setCustomerName(\"\");\r\n    // 待ち組数を再取得して表示を更新\r\n    const updateRes = await fetch('/api/waiting');\r\n    const updateData = await updateRes.json();\r\n    setWaitingCount(updateData.length);\r\n  } else {\r\n    alert(\"エラーが発生しました。もう一度お試しください。\");\r\n  }\r\n};"],"names":[],"mappings":"AAAA,MAAM,iBAAiB;IACrB,IAAI,CAAC,cAAc,OAAO,MAAM;IAEhC,MAAM,MAAM,MAAM,MAAM,gBAAgB;QACtC,QAAQ;QACR,SAAS;YAAE,gBAAgB;QAAmB;QAC9C,MAAM,KAAK,SAAS,CAAC;YAAE,MAAM;YAAc;QAAS;IACtD;IAEA,IAAI,IAAI,EAAE,EAAE;QACV,MAAM,GAAG,aAAa,WAAW,CAAC;QAClC,gBAAgB;QAChB,kBAAkB;QAClB,MAAM,YAAY,MAAM,MAAM;QAC9B,MAAM,aAAa,MAAM,UAAU,IAAI;QACvC,gBAAgB,WAAW,MAAM;IACnC,OAAO;QACL,MAAM;IACR;AACF"}}]
+}

@@ -1,0 +1,2698 @@
+[00:00:03.738] Server  LOG     ✓ Ready in 2.5s
+[00:00:05.320] Browser ERROR   データ取得失敗
+[00:00:05.321] Browser ERROR   データ取得失敗
+[00:00:05.321] Browser ERROR   データ取得失敗
+[00:00:05.321] Browser ERROR   データ取得失敗
+[00:00:06.256] Server  WARN    ⚠ Cross origin request detected from 100.64.2.38 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:07.850] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:17.001] Server  ERROR   DB保存エラー: PrismaClientValidationError: 
+Invalid `prisma.waiting.create()` invocation in
+C:\Users\monet\Desktop\yoyaku\.next\dev\server\chunks\[root-of-the-server]__4c855463._.js:83:47
+
+  80 try {
+  81     const { name, prefType } = await req.json();
+  82     // PrismaでDBに保存
+→ 83     const newEntry = await prisma.waiting.create({
+           data: {
+             name: "ナモヘイ",
+             prefType: "TABLE",
+             status: "WAITING",
+         +   partySize: Int
+           }
+         })
+
+Argument `partySize` is missing.
+[00:01:59.374] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:12.453] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:10.862] Server  LOG     ✓ Compiled in 190ms
+[00:06:11.729] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:11.741] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:12.990] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:14.045] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:14.265] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:14.265] Browser ERROR   データ取得失敗
+[00:06:14.265] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:14.265] Browser ERROR   データ取得失敗
+[00:06:14.717] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:14.717] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:19.726] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:19.729] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:19.729] Browser ERROR   データ取得失敗
+[00:06:24.726] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:24.726] Browser ERROR   データ取得失敗
+[00:06:24.727] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:29.729] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:29.729] Browser ERROR   データ取得失敗
+[00:06:29.730] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:34.740] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:34.741] Browser ERROR   データ取得失敗
+[00:06:34.742] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:39.724] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:39.725] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:39.725] Browser ERROR   データ取得失敗
+[00:06:44.717] Browser ERROR   データ取得失敗
+[00:06:44.717] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:44.718] Browser ERROR   ./src/app/page.tsx:43:5
+Parsing ecmascript source code failed
+  41 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  42 |     }
+> 43 |   } catch (e) {
+     |     ^^^^^
+  44 |     alert("サーバーと通信できませんでした。");
+  45 |   }
+  46 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:48.736] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:48.739] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:49.730] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:49.731] Browser ERROR   データ取得失敗
+[00:06:49.731] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:54.718] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:54.718] Browser ERROR   データ取得失敗
+[00:06:54.719] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:59.721] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:59.721] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:06:59.722] Browser ERROR   データ取得失敗
+[00:07:04.730] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:04.730] Browser ERROR   データ取得失敗
+[00:07:04.732] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:09.723] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:09.723] Browser ERROR   データ取得失敗
+[00:07:09.724] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:14.716] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:14.716] Browser ERROR   データ取得失敗
+[00:07:14.717] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:51.718] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:51.719] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:51.719] Browser ERROR   データ取得失敗
+[00:07:51.719] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:51.719] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:52.722] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:52.723] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:54.385] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:54.386] Browser ERROR   データ取得失敗
+[00:07:54.732] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:58.445] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:07:58.445] Browser ERROR   データ取得失敗
+[00:07:58.731] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:04.717] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:04.718] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:04.718] Browser ERROR   データ取得失敗
+[00:08:09.734] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:09.734] Browser ERROR   データ取得失敗
+[00:08:09.734] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:14.799] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:14.802] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:14.802] Browser ERROR   データ取得失敗
+[00:08:19.721] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:19.721] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:19.722] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:19.722] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:19.722] Browser ERROR   データ取得失敗
+[00:08:24.730] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:24.730] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:24.730] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:24.731] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:24.731] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:24.731] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:24.731] Browser ERROR   データ取得失敗
+[00:08:29.725] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:29.728] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:29.728] Browser ERROR   データ取得失敗
+[00:08:34.722] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:34.722] Browser ERROR   データ取得失敗
+[00:08:34.722] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:37.738] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:37.741] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:39.720] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:39.720] Browser ERROR   データ取得失敗
+[00:08:39.721] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:44.722] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:44.723] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:44.723] Browser ERROR   データ取得失敗
+[00:08:49.720] Browser ERROR   データ取得失敗
+[00:08:49.720] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:49.720] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:54.727] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:54.727] Browser ERROR   データ取得失敗
+[00:08:54.727] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:59.720] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:08:59.720] Browser ERROR   データ取得失敗
+[00:08:59.720] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:35.236] Server  LOG     ✓ Compiled in 104ms
+[00:09:35.728] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:35.729] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:37.546] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:37.546] Browser ERROR   データ取得失敗
+[00:09:37.729] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:38.988] Server  ERROR   ⨯ ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+
+[00:09:38.998] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:39.613] Browser ERROR   uncaughtError: Error: ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+
+[00:09:39.723] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:39.723] Browser ERROR   データ取得失敗
+[00:09:39.723] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:39.723] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:40.401] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:40.401] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:40.725] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:43.914] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:44.721] Browser ERROR   データ取得失敗
+[00:09:44.721] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:49.732] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:49.732] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:49.733] Browser ERROR   データ取得失敗
+[00:09:49.741] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:49.741] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:54.731] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:54.731] Browser ERROR   データ取得失敗
+[00:09:54.732] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:59.723] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:09:59.724] Browser ERROR   データ取得失敗
+[00:09:59.724] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:04.726] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:04.727] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:04.727] Browser ERROR   データ取得失敗
+[00:10:09.715] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:09.736] Browser ERROR   データ取得失敗
+[00:10:09.737] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:14.725] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:14.725] Browser ERROR   データ取得失敗
+[00:10:14.726] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:19.734] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:19.739] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:19.739] Browser ERROR   データ取得失敗
+[00:10:24.732] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:24.733] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:24.736] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:24.737] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:24.737] Browser ERROR   データ取得失敗
+[00:10:29.724] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:29.725] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:29.726] Browser ERROR   データ取得失敗
+[00:10:34.727] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:34.727] Browser ERROR   データ取得失敗
+[00:10:34.728] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:51.723] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:51.723] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:51.723] Browser ERROR   データ取得失敗
+[00:10:51.724] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:10:51.724] Browser ERROR   ./src/app/page.tsx:46:5
+Parsing ecmascript source code failed
+  44 |       alert("エラー: " + (errorData.error || "登録に失敗しました"));
+  45 |     }
+> 46 |   } catch (e) {
+     |     ^^^^^
+  47 |     alert("サーバーと通信できませんでした。");
+  48 |   }
+  49 | };
+
+Expected a semicolon
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:11:34.830] Server  LOG     ✓ Compiled in 257ms
+[00:11:37.901] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:38.321] Server  ERROR   ⨯ ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+
+
+[00:11:38.415] Server  ERROR   ⨯ ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+
+
+[00:11:38.493] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:38.613] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:38.613] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:38.613] Browser ERROR   データ取得失敗
+[00:11:38.875] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:39.736] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:39.736] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:39.736] Browser ERROR   データ取得失敗
+[00:11:39.736] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:39.736] Browser ERROR   データ取得失敗
+[00:11:39.736] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:48.778] Server  ERROR   ⨯ ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+
+
+[00:11:49.733] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:49.735] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:49.735] Browser ERROR   データ取得失敗
+[00:11:51.717] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:51.719] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:51.719] Browser ERROR   データ取得失敗
+[00:11:58.773] Server  ERROR   ⨯ ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+
+
+[00:11:59.726] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:59.727] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:11:59.727] Browser ERROR   データ取得失敗
+[00:12:06.730] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:12:06.731] Browser ERROR   ./src/app/api/waiting/route.ts:21:1
+Parsing ecmascript source code failed
+  19 | // 新規受付（受付画面で使用）
+  20 | export async function POST(req: Request) {
+> 21 | export async function POST(req: Request) {
+     | ^^^^^^
+  22 |   try {
+  23 |     const { name, prefType, partySize } = await req.json();
+  24 |     const newEntry = await prisma.waiting.create({
+
+'import', and 'export' cannot be used outside of module code
+[00:12:09.271] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:25.049] Server  LOG     ✓ Compiled in 60ms
+[00:16:25.721] Browser ERROR   The final argument passed to %s changed size between renders. The order and size of this array must remain constant.
+
+Previous: %s
+Incoming: %s useEffect [false] [false, [object Object]]

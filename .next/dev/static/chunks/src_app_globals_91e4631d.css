@@ -1,0 +1,19 @@
+/* [project]/src/app/globals.css [app-client] (css) */
+@tailwind base;
+
+@tailwind components;
+
+@tailwind utilities;
+
+:root {
+  --background: #fdfcfb;
+  --foreground: #3d3935;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: Helvetica Neue, Arial, Hiragino Kaku Gothic ProN, Hiragino Sans, Meiryo, sans-serif;
+}
+
+/*# sourceMappingURL=src_app_globals_91e4631d.css.map*/

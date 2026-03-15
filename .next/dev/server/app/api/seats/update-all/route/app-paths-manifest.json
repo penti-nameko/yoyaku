@@ -1,0 +1,3 @@
+{
+  "/api/seats/update-all/route": "app/api/seats/update-all/route.js"
+}
